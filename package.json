@@ -11,7 +11,7 @@
     "classnames": "^2.2.6",
     "react": "^16.8.6",
     "react-dom": "^16.8.6",
-    "react-scripts": "3.0.1",
+    "react-scripts": "5.0.1",
     "typescript": "3.5.3"
   },
   "scripts": {
@@ -43,7 +43,7 @@
     "@storybook/addon-actions": "^5.1.9",
     "@storybook/addon-links": "^5.1.9",
     "@storybook/addons": "^5.1.9",
-    "@storybook/react": "^5.1.9",
+    "@storybook/react": "^10.2.10",
     "@types/storybook__react": "^4.0.2",
     "babel-loader": "^8.0.6",
     "ts-loader": "^6.0.4"
